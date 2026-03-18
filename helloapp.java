@@ -1,6 +1,14 @@
 public class helloapp {
     public static void main(String[] args) {
-        String name = (args.length > 0) ? args[0] : "World";
-        System.out.println("Hello, " + name + "!");
+        String greeting;
+        
+        if (args.length > 0) {
+            String names = String.join(", ", args);
+            greeting = "Hello, " + names + "!";
+        } else {
+            greeting = "Hello, World!";
+        }
+        
+        System.out.println(greeting);
     }
 }
